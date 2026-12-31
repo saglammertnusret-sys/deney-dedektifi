@@ -1,0 +1,200 @@
+{
+  "eski": {
+    "kod": 150,
+    "gecersiz": 0,
+    "gercek_satir": 83,
+    "temiz": 71,
+    "temiz_alarm": 10,
+    "tam_satir": 140,
+    "medyan_sn": 0.000295,
+    "satir": {
+      "TP": 83,
+      "FP": 10,
+      "FN": 0,
+      "precision": 0.89247,
+      "recall": 1.0,
+      "F1": 0.94318
+    },
+    "satir_ve_tur": {
+      "TP": 83,
+      "FP": 10,
+      "FN": 0,
+      "precision": 0.89247,
+      "recall": 1.0,
+      "F1": 0.94318
+    },
+    "tur": {
+      "target": {
+        "TP": 15,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "scale": {
+        "TP": 13,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "impute": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "select": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "smote": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "overlap": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "time": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "group": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "tune": {
+        "TP": 10,
+        "FP": 10,
+        "FN": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "F1": 0.66667
+      }
+    }
+  },
+  "yeni": {
+    "kod": 150,
+    "gecersiz": 0,
+    "gercek_satir": 83,
+    "temiz": 71,
+    "temiz_alarm": 0,
+    "tam_satir": 150,
+    "medyan_sn": 0.000594,
+    "satir": {
+      "TP": 83,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "satir_ve_tur": {
+      "TP": 83,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "tur": {
+      "target": {
+        "TP": 15,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "scale": {
+        "TP": 13,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "impute": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "select": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "smote": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "overlap": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "time": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "group": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "tune": {
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      }
+    }
+  }
+}

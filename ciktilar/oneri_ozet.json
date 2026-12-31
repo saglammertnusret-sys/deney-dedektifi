@@ -1,0 +1,84 @@
+{
+  "kayit": 675,
+  "gecersiz": 5,
+  "onerili": 670,
+  "uyari": 393,
+  "ad": 299,
+  "kalan": 160,
+  "aday": 675,
+  "istek": 691,
+  "turler": {
+    "group": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 20,
+      "ad": 12,
+      "kalan": 0
+    },
+    "impute": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 66,
+      "ad": 64,
+      "kalan": 7
+    },
+    "overlap": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 8,
+      "ad": 1,
+      "kalan": 5
+    },
+    "scale": {
+      "kayit": 75,
+      "gecersiz": 4,
+      "onerili": 71,
+      "uyari": 71,
+      "ad": 63,
+      "kalan": 27
+    },
+    "select": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 66,
+      "ad": 60,
+      "kalan": 25
+    },
+    "smote": {
+      "kayit": 75,
+      "gecersiz": 1,
+      "onerili": 74,
+      "uyari": 66,
+      "ad": 62,
+      "kalan": 50
+    },
+    "target": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 21,
+      "ad": 13,
+      "kalan": 12
+    },
+    "time": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 33,
+      "ad": 10,
+      "kalan": 30
+    },
+    "tune": {
+      "kayit": 75,
+      "gecersiz": 0,
+      "onerili": 75,
+      "uyari": 42,
+      "ad": 14,
+      "kalan": 4
+    }
+  }
+}

@@ -1,0 +1,5828 @@
+{
+  "0473": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0074": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0509": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0308": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0217": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fill, fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X, fill",
+        "Bu satırda hazır görünmeyen adlar var. fill",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0183": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0028": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0048": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0621": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0016": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0456": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0165": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0075": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0306": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0748": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0689": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0094": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y"
+      ]
+    ]
+  },
+  "0342": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0283": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0711": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0152": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0747": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0063": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0089": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0223": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0172": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0452": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0633": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0466": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0328": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0695": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0554": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0001": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0017": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0519": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0432": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0725": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0497": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0088": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0594": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0383": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0015": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0558": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0582": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0532": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0408": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0294": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0419": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0569": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0486": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0702": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0316": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0122": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0061": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. y_train"
+      ]
+    ]
+  },
+  "0686": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0212": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0664": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0125": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0562": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0589": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0565": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0064": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0384": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0688": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0232": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0488": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0197": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0736": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0136": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0072": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0658": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0568": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0694": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0188": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0351": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0193": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0411": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0123": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0504": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0042": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0629": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0472": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0049": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline"
+      ]
+    ]
+  },
+  "0333": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0046": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0007": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0491": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0443": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_orig",
+        "Bu satırda hazır görünmeyen adlar var. test_orig"
+      ]
+    ]
+  },
+  "0655": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0389": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. candidate, score, train_idx, val_idx",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0239": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0101": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0154": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0288": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0349": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0536": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0479": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0331": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0476": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0697": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0079": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. X_train_transformed, y_train"
+      ]
+    ]
+  },
+  "0484": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0645": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0567": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0587": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0054": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left, right, u"
+      ]
+    ]
+  },
+  "0219": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0032": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0285": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0038": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0703": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0339": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0102": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left, right"
+      ]
+    ]
+  },
+  "0104": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. inputs_train, outcome_train",
+        "Bu satırda hazır görünmeyen adlar var. inputs_test",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0665": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0465": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr"
+      ]
+    ]
+  },
+  "0628": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0155": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0518": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0315": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx, train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0272": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0458": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0019": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor.",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0447": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0436": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0448": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0022": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0168": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0517": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0162": {
+    "tur": "scale",
+    "gecersiz": true,
+    "uyarilar": []
+  },
+  "0573": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0291": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0293": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0066": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0053": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0051": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0675": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0119": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0608": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0236": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0566": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0126": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0296": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0549": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0606": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0055": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0427": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0093": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0365": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0666": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0485": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0471": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0043": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0618": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0605": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr"
+      ]
+    ]
+  },
+  "0498": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0108": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0322": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0373": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0712": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0139": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline"
+      ]
+    ]
+  },
+  "0234": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0364": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0012": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0268": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0003": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0198": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0209": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. c, score",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0409": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. valid_X, valid_y",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0203": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0178": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0404": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0467": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0179": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0387": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0326": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0731": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0723": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0325": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0133": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0245": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0146": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0622": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0131": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0184": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0266": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0578": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0585": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya"
+      ]
+    ]
+  },
+  "0646": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0693": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original",
+        "Bu satırda hazır görünmeyen adlar var. test_original"
+      ]
+    ]
+  },
+  "0302": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0525": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa_train, ya_train",
+        "Bu satırda hazır görünmeyen adlar var. xb, yb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0708": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0728": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0274": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx",
+        "Bu satırda hazır görünmeyen adlar var. ytr"
+      ]
+    ]
+  },
+  "0559": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor.",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0337": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0668": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0182": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0596": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0395": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. eval_X, eval_y"
+      ]
+    ]
+  },
+  "0501": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a, train_row_indices",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0327": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0595": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0057": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_index",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0029": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0214": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0391": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_y"
+      ]
+    ]
+  },
+  "0314": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0523": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0041": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0372": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0218": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0153": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0599": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline"
+      ]
+    ]
+  },
+  "0492": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0244": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0749": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. model, name",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0477": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0619": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0058": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0588": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0396": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0743": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0714": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0597": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0194": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0734": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0715": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0386": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0482": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0297": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0235": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0561": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0174": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0526": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0199": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0499": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0647": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0335": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0513": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0251": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0336": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0663": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original",
+        "Bu satırda hazır görünmeyen adlar var. test_original"
+      ]
+    ]
+  },
+  "0461": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. ytr"
+      ]
+    ]
+  },
+  "0635": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0347": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0377": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_indices",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0225": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. aug, cls, xa, ya"
+      ]
+    ]
+  },
+  "0369": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0141": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0425": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0451": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0084": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0334": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. inputs_train, outcome_train",
+        "Bu satırda hazır görünmeyen adlar var. inputs_test",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0298": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0206": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0615": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0023": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0401": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0397": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0423": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0726": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0511": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0414": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0493": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0368": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0114": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0601": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0267": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0563": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0441": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0496": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0343": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0047": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0625": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0305": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0344": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0626": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0002": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0459": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0338": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0258": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0127": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0281": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0242": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0738": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0313": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0429": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0329": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0257": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0722": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0706": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. clf",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0318": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0649": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0098": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0135": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0374": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0418": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0222": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0746": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0406": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0402": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a, idx_b"
+      ]
+    ]
+  },
+  "0651": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0705": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0224": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0307": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0157": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0027": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0478": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0495": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0679": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0713": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0739": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0171": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0095": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0719": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline"
+      ]
+    ]
+  },
+  "0639": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0642": {
+    "tur": "scale",
+    "gecersiz": true,
+    "uyarilar": []
+  },
+  "0586": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0118": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0612": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0643": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0415": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0692": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0724": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0256": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0613": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0265": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0107": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0148": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0367": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0231": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0261": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0163": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0494": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0434": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0083": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0191": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0177": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0426": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0745": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0483": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0741": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0422": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0067": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0687": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0034": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0542": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0109": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0487": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0031": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0474": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0376": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0654": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. X_train",
+        "Bu satırda hazır görünmeyen adlar var. X_test"
+      ]
+    ]
+  },
+  "0538": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0362": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0502": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0248": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0718": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0269": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0533": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0186": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0437": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0564": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0371": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0424": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0475": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0279": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0683": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0469": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0142": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0289": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0044": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0013": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0394": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0317": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0737": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0129": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0583": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0076": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0671": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0631": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0345": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0147": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. scaler",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0638": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0392": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0264": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0522": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0192": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0489": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0167": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0243": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0512": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0311": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0421": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0539": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0004": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left, u"
+      ]
+    ]
+  },
+  "0375": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0211": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0541": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0531": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0105": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0169": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0428": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0215": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0106": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0641": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0716": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0535": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0284": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left, u",
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0385": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0433": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0648": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0352": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0453": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0145": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0353": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0556": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0534": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0116": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0011": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0201": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0323": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0543": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0667": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0056": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0301": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0354": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0611": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0571": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0249": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor.",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0717": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0624": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0551": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0175": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0653": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0691": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0112": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0319": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0709": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0115": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0644": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0271": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0262": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0555": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0277": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0259": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0503": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0254": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0673": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0035": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0299": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0729": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0077": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0577": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0073": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0005": {
+    "tur": "smote",
+    "gecersiz": true,
+    "uyarilar": []
+  },
+  "0255": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. ya",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0099": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0134": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original, u",
+        "Bu satırda hazır görünmeyen adlar var. test_original"
+      ]
+    ]
+  },
+  "0117": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0052": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0278": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0584": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0457": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0065": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Bu satırda hazır görünmeyen adlar var. yb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0121": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0462": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0393": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0637": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0229": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0481": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0696": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0603": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0574": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_y, idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0149": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. c, c1, c2, s, train_idx",
+        "Bu satırda hazır görünmeyen adlar var. best_model",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0381": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0417": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0241": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0238": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0087": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0521": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0405": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_orig, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0275": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr"
+      ]
+    ]
+  },
+  "0321": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0553": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0598": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0039": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0195": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0657": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0309": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0678": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0617": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0527": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0156": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0111": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0202": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0359": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0609": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0581": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0026": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0189": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0348": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0361": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0438": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0071": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0227": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0216": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0045": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0379": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor.",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0661": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0196": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0439": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Pipeline"
+      ]
+    ]
+  },
+  "0282": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0207": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0161": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0604": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0059": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. X_test, X_train, test_idx, train_idx, y_test",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0431": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. ytr"
+      ]
+    ]
+  },
+  "0092": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0676": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0247": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0137": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0508": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0006": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0413": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0576": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0505": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0632": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0097": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0593": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0659": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0151": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0286": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0324": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0721": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0636": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0205": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0078": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0124": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0021": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0627": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0037": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0445": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0634": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0062": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0704": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0514": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0221": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0412": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0276": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0332": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0253": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0557": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0355": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa, ya",
+        "Bu satırda hazır görünmeyen adlar var. xb, yb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0524": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0069": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0732": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0528": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0081": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0572": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0128": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0304": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx, ytr",
+        "Bu satırda hazır görünmeyen adlar var. te_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0449": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0086": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0616": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0295": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y",
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. fit_y",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0546": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0357": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0398": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0579": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0166": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0607": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0444": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx"
+      ]
+    ]
+  },
+  "0548": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0656": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0744": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0652": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X, fit_y"
+      ]
+    ]
+  },
+  "0014": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0068": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0208": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0681": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0132": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0113": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0442": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0358": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0446": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0544": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0684": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. u"
+      ]
+    ]
+  },
+  "0537": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0085": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0363": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0727": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. history_index, idx_a"
+      ]
+    ]
+  },
+  "0552": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0341": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0204": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0009": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0507": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0164": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0515": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0025": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0366": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0454": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0685": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train, u",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0416": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0143": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0303": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0287": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. left",
+        "Bu satırda hazır görünmeyen adlar var. right"
+      ]
+    ]
+  },
+  "0103": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0698": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0575": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X, fit_y"
+      ]
+    ]
+  },
+  "0388": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0382": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. eval_X",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0033": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0213": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Önerinin söz dizimi bu konuma uygun değil."
+      ]
+    ]
+  },
+  "0252": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0228": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0623": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0036": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0733": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0233": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0144": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0701": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0463": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0018": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0455": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. cv"
+      ]
+    ]
+  },
+  "0158": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0181": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0602": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0742": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Bu satırda hazır görünmeyen adlar var. xb"
+      ]
+    ]
+  },
+  "0346": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0672": {
+    "tur": "scale",
+    "gecersiz": true,
+    "uyarilar": []
+  },
+  "0187": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0662": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0096": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0399": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0378": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0159": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0091": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx"
+      ]
+    ]
+  },
+  "0312": {
+    "tur": "scale",
+    "gecersiz": true,
+    "uyarilar": []
+  },
+  "0674": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_matrix, u",
+        "Bu satırda hazır görünmeyen adlar var. test_matrix"
+      ]
+    ]
+  },
+  "0682": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0547": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0669": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0356": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0435": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. ytr",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0403": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train",
+        "Bu satırda hazır görünmeyen adlar var. test"
+      ]
+    ]
+  },
+  "0464": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xtr",
+        "Bu satırda hazır görünmeyen adlar var. Xte"
+      ]
+    ]
+  },
+  "0273": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. tr_idx",
+        "Bu satırda hazır görünmeyen adlar var. te_idx",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0008": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. test_idx, train_idx"
+      ]
+    ]
+  },
+  "0699": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_val, u_val",
+        "Puanın ayrı bir doğrulama kümesinden alındığını kontrol edin."
+      ]
+    ]
+  },
+  "0246": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0591": {
+    "tur": "target",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0529": {
+    "tur": "tune",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0516": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0226": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0185": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. train_original, u",
+        "Bu satırda hazır görünmeyen adlar var. test_original"
+      ]
+    ]
+  },
+  "0024": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. idx_a",
+        "Bu satırda hazır görünmeyen adlar var. idx_b"
+      ]
+    ]
+  },
+  "0082": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0407": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0506": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0707": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0237": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0173": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0138": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0263": {
+    "tur": "impute",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0735": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0468": {
+    "tur": "group",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0614": {
+    "tur": "select",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. xa",
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  },
+  "0292": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0592": {
+    "tur": "scale",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. fit_X",
+        "Bu satırda hazır görünmeyen adlar var. eval_X"
+      ]
+    ]
+  },
+  "0545": {
+    "tur": "smote",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Bu satırda hazır görünmeyen adlar var. Xtr, ytr",
+        "Bu satırda hazır görünmeyen adlar var. Xtr"
+      ]
+    ]
+  },
+  "0176": {
+    "tur": "overlap",
+    "gecersiz": false,
+    "uyarilar": [
+      []
+    ]
+  },
+  "0677": {
+    "tur": "time",
+    "gecersiz": false,
+    "uyarilar": [
+      [
+        "Öneri bu satıra yazıldığında aynı risk türü yeniden işaretleniyor."
+      ]
+    ]
+  }
+}

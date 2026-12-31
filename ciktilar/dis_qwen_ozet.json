@@ -1,0 +1,29 @@
+{
+  "adet": 484,
+  "preproc": {
+    "TP": 42,
+    "FP": 81,
+    "FN": 89,
+    "precision": 0.34146,
+    "recall": 0.32061,
+    "F1": 0.33071
+  },
+  "overlap": {
+    "TP": 8,
+    "FP": 25,
+    "FN": 72,
+    "precision": 0.24242,
+    "recall": 0.1,
+    "F1": 0.14159
+  },
+  "birlesik": {
+    "TP": 50,
+    "FP": 106,
+    "FN": 161,
+    "precision": 0.32051,
+    "recall": 0.23697,
+    "F1": 0.27248
+  },
+  "gecersiz": 17,
+  "uzun": 116
+}

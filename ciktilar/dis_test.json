@@ -1,0 +1,62 @@
+{
+  "kapsam": {
+    "toplam": 614,
+    "etiketsiz": 2,
+    "eslesme_yok": 12,
+    "incelenen": 600
+  },
+  "eski": {
+    "adet": 600,
+    "preproc": {
+      "TP": 26,
+      "FP": 8,
+      "FN": 149,
+      "precision": 0.76471,
+      "recall": 0.14857,
+      "F1": 0.2488
+    },
+    "overlap": {
+      "TP": 65,
+      "FP": 8,
+      "FN": 30,
+      "precision": 0.89041,
+      "recall": 0.68421,
+      "F1": 0.77381
+    },
+    "birlesik": {
+      "TP": 91,
+      "FP": 16,
+      "FN": 179,
+      "precision": 0.85047,
+      "recall": 0.33704,
+      "F1": 0.48276
+    }
+  },
+  "yeni": {
+    "adet": 600,
+    "preproc": {
+      "TP": 97,
+      "FP": 26,
+      "FN": 78,
+      "precision": 0.78862,
+      "recall": 0.55429,
+      "F1": 0.65101
+    },
+    "overlap": {
+      "TP": 65,
+      "FP": 9,
+      "FN": 30,
+      "precision": 0.87838,
+      "recall": 0.68421,
+      "F1": 0.76923
+    },
+    "birlesik": {
+      "TP": 162,
+      "FP": 35,
+      "FN": 108,
+      "precision": 0.82234,
+      "recall": 0.6,
+      "F1": 0.69379
+    }
+  }
+}

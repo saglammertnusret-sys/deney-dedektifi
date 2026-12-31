@@ -1,0 +1,57 @@
+{
+  "durum": "EGITIM_TAMAMLANDI",
+  "baslangic_utc": "2026-12-30T17:37:40.341544+00:00",
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "epochs": 1,
+  "lr": 0.00013,
+  "seed": 42,
+  "max_length": 1024,
+  "batch": 1,
+  "accum": 8,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_hedef": [
+    "q_proj",
+    "v_proj"
+  ],
+  "nicemleme": "NF4, çift nicemleme",
+  "gecmis": [
+    {
+      "epoch": 1,
+      "egitim_token_kaybi": 0.3798971553135006,
+      "dev_token_kaybi": 0.02053709361356015,
+      "egitim_hedef_token": 57750,
+      "dev_hedef_token": 12375
+    }
+  ],
+  "optimizasyon_adimi": 438,
+  "calisma": "20261230-203740-hgkk5_iz",
+  "veri_sha256": "d3ef0320f49f593fb2311d0e862f4cef7d556937ea8c954424ef88cf87ffde86",
+  "ornekler": {
+    "train": 3500,
+    "dev": 750,
+    "test": 750
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "cuda": "12.8",
+  "surumler": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "bitsandbytes": "0.49.2"
+  },
+  "son_katman_sayisi": 4,
+  "hesaplama_tipi": "torch.bfloat16",
+  "en_uzun_dizi": 483,
+  "egitilen_parametre": 360448,
+  "secilen_epoch": 1,
+  "en_iyi_dev_token_kaybi": 0.02053709361356015,
+  "en_buyuk_agirlik_degisimi": 0.034373559057712555,
+  "tepe_tensor_mib": 8436.4,
+  "tepe_rezerv_mib": 9812.0,
+  "adaptor": "adaptor",
+  "sure_saniye": 1376.11
+}
