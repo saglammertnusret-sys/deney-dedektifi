@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deney Dedektifi | Kod denetimi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f4;color:#113432;font:16px/1.55 system-ui,sans-serif}
+header{background:#093b39;color:white;padding:18px max(4vw,24px);font-weight:650}
+main{max-width:1250px;padding:24px 4vw;margin:auto}h1{font-size:clamp(26px,4vw,38px);line-height:1.18;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:20px;margin:0 0 14px}p{margin:6px 0 16px}small{color:#506961}button,select{font:inherit;border:1px solid #a8bab4;background:white;color:inherit;border-radius:7px;padding:8px 12px;cursor:pointer}
+button:disabled{opacity:.6}button:hover{border-color:#06544b}.go{background:#00675c;color:white;font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:24px;align-items:start;margin:26px 0}
+section,aside{background:white;border:1px solid #d7e0da;border-radius:12px;padding:22px;min-width:0}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+textarea,pre{font:14px/1.58 Consolas,monospace}textarea{width:100%;min-height:390px;resize:vertical;background:#102d2e;color:#f0f8ef;white-space:pre;border:0;padding:14px;border-radius:7px;margin:15px 0;tab-size:4}
+article{border-top:1px solid #d6e3dc;padding-top:14px;margin-top:14px}article b{color:#a3411e}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf4f0;padding:10px}
+#notice{color:#844020}#status{color:#01675a}input{max-width:230px}
+@media(max-width:810px){.grid{grid-template-columns:1fr}section,aside{padding:16px}textarea{min-height:250px}}
+select{max-width:100%}details{margin:12px 0}summary{cursor:pointer;color:#00675c;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:14px}
+td,th{border-bottom:1px solid #d6e3dc;text-align:right;padding:7px 3px}td:first-child,th:first-child{text-align:left}
+#status{margin:0 0 12px}#result{overflow-wrap:anywhere}header span{opacity:.78;font-weight:400}
+</style>
+<header>Deney Dedektifi <span> &nbsp; / &nbsp; 5.000 kodluk deney</span></header>
+<main><h1>Veri sızıntısı denetimi</h1>
+<p>Denetçi, test bilgisinin eğitime nereden karışabileceğini araştırır. Kendi dosyanızı seçin veya kayıtlı örneklerden birini deneyin.</p>
+<div class="grid"><section><h2><label for="src">Python kodu</label></h2>
+<div class="row"><select id="kind" aria-label="Deney örneği"></select><button id="example">Örneği yükle</button>
+<input type="file" id="file" accept=".py" aria-label="Python dosyası"></div>
+<textarea id="src" spellcheck="false" placeholder="İncelenecek Python kodunu buraya yapıştırın"></textarea>
+<div class="row"><select id="mode" aria-label="İnceleme yöntemi"><option value="local">Akış denetçisi</option><option value="saved">Kayıtlı Qwen ve Nemotron</option><option value="qwen">Akış denetçisi ve yerel Qwen</option><option value="cloud">Qwen ve NVIDIA önerileri</option></select>
+<button id="run" class="go">Kodu incele</button></div>
+<p id="notice"></p><small>En fazla 160 satır ve 6.000 karakter. Yapıştırılan kod ve model önerileri çalıştırılmaz. İlk Qwen yüklemesi biraz sürebilir.</small>
+</section>
+<aside aria-live="polite"><h2>İnceleme sonucu</h2><div id="status">Örneği yükleyip incelemeyi başlatın.</div><div id="result"></div></aside></div>
+</main>
+<script>
+const el=id=>document.getElementById(id), src=el('src'), result=el('result'), statusBox=el('status')
+const titles={target:'Hedef sızıntısı',scale:'Ölçekleme',impute:'Eksik değer',select:'Özellik seçimi veya PCA',smote:'Yeniden örnekleme',overlap:'Kayıt örtüşmesi',time:'Gelecek bilgisi',group:'Ortak kişiler',tune:'Testle model seçimi',clean:'Temiz örnek',old:'İki riskli Random Forest örneği'}
+for (const [k,v] of Object.entries(titles)) el('kind').add(new Option(v,k))
+let samples, version=0
+function add(parent,tag,text){
+  const node=document.createElement(tag)
+  node.textContent=text??''
+  parent.append(node)
+  return node
+}
+function clearView(){version++;result.replaceChildren();statusBox.textContent='Kod incelemeye hazır.'}
+src.oninput=clearView
+async function example(){
+  const kind=el('kind').value
+  try {
+    samples??=await (await fetch('/deneyler')).json()
+    src.value=kind==='old'?await (await fetch('/ornek')).text():samples[kind]
+    el('file').value=''
+    clearView()
+  }catch{statusBox.textContent='Örnek yüklenemedi.'}
+}
+el('example').onclick=example
+el('file').onchange=async e=>{
+  const file=e.target.files[0]
+  if(!file)return
+  if(file.size>30000){statusBox.textContent='Daha kısa bir dosya seçin.';return}
+  src.value=await file.text()
+  clearView()
+}
+el('mode').onchange=()=>{el('notice').textContent=el('mode').value==='cloud'?'Bulgu çıkarsa kod ve bulgular NVIDIA’ya gönderilir. Bu seçenek API kotası kullanır. Gizli bilgi içeren kod göndermeyin.':el('mode').value==='saved'?'Yalnız kayıtlı deneylerde önceki model yanıtları gösterilir. Bu modda GPU veya internet gerekmez.':''}
+async function post(path,body){
+  const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+  const out=await response.json()
+  if(!response.ok)throw new Error(out.error||'İstek tamamlanamadı.')
+  return out
+}
+function experiment(box,d,live=false){
+  box.replaceChildren()
+  add(box,'h2',(live?'Yeni ölçüm':'Kayıtlı ölçüm')+' · '+d.id)
+  const table=add(box,'table')
+  const a=d.initial,b=d.fixed
+  function row(name,fn){
+    const tr=add(table,'tr'),tag=fn?'td':'th'
+    add(tr,tag,name)
+    add(tr,tag,fn?fn(a):'İlk kod')
+    if(b)add(tr,tag,fn?fn(b):'Düzeltilmiş')
+  }
+  row('Ölçüt')
+  row('Model doğruluğu',x=>'%'+(x.accuracy*100).toFixed(2).replace('.',','))
+  row('Ortak kişi',x=>x.shared_groups)
+  row('Eğitim verisi değişti mi?',x=>x.changed?'Evet':'Hayır')
+  row('Tahmin değişti mi?',x=>x.decision_changed?'Evet':'Hayır')
+  add(box,'p','Deney yalnızca test verisini değiştirir. Aynı girdilerde tahminlerin veya eğitim verisinin değişmesi, test bilgisinin eğitime karıştığına işaret eder. Değişim olmaması tek başına yeterli kanıt sağlamaz.')
+  if(b&&a.split!==b.split)add(box,'p','Kişiler ayrıldığı için iki doğruluk değeri farklı test kümelerine aittir.')
+  if(d.warnings?.length)add(box,'small','Sayısal uyarı kaydedildi. '+d.warnings.join(', '))
+  const btn=add(box,'button','Deneyi yeniden çalıştır')
+  btn.onclick=async()=>{
+    btn.disabled=true
+    btn.textContent='Ölçülüyor…'
+    el('run').disabled=true
+    try{experiment(box,await post('/deney',{code:src.value}),true)}
+    catch(e){btn.disabled=false;btn.textContent='Tekrar dene';add(box,'p',e.message)}
+    finally{el('run').disabled=false}
+  }
+}
+function draw(out){
+  statusBox.textContent=out.steps.join(' · ')+' · '+out.elapsed+' sn'
+  add(result,'h2',out.main.length?out.main.length+' risk bulundu':'İzlenen kalıplarda risk bulunamadı')
+  for(const f of out.main){
+    const a=add(result,'article')
+    add(a,'b','Satır '+f.line+' · '+f.title)
+    add(a,'pre',f.quote)
+    add(a,'p',f.why)
+    add(a,'p',f.fix)
+    if(f.explanation)add(a,'small','Qwen açıklaması · '+f.explanation)
+  }
+  if(out.experiment)experiment(add(result,'article'),out.experiment)
+  if(out.corrected){
+    const a=add(result,'details')
+    add(a,'summary','Otomatik düzeltmeyi göster')
+    add(a,'p','Yeni taramada kalan bulgu sayısı '+out.remaining.length+'. Öneriyi uygulamadan önce kontrol edin.')
+    add(a,'pre',out.corrected)
+    const btn=add(a,'button','Düzeltilmiş kodu kopyala')
+    btn.onclick=async()=>{try{await navigator.clipboard.writeText(out.corrected);btn.textContent='Kopyalandı'}catch{btn.textContent='Kodu seçip kopyalayın'}}
+  }
+  for(const f of out.review){const a=add(result,'details');add(a,'summary','Qwen ek şüphesi · Satır '+f.line+' · '+f.title);add(a,'pre',f.quote);add(a,'p','Akış denetçisi bu bulguyu doğrulamadı.')}
+  for(const f of out.suggestions){const a=add(result,'article');add(a,'b','Nemotron önerisi · Satır '+f.line);add(a,'p',f.fix);if(f.code)add(a,'pre',f.code);for(const w of f.warnings||[])add(a,'p',w);add(a,'small','Bu öneri çalıştırılmadı. Örneği olduğu gibi yapıştırmadan önce kodun sırasını ve adlarını kontrol edin.')}
+  for(const error of out.errors)add(result,'p',error)
+}
+el('run').onclick=async()=>{
+  const mode=el('mode').value
+  if(mode==='cloud'&&!confirm('Bulgu çıkarsa kod ve bulgular NVIDIA API’ye iletilecek. Devam edilsin mi?'))return
+  const id=++version
+  el('run').disabled=true
+  result.replaceChildren()
+  statusBox.textContent='İnceleniyor…'
+  try{const out=await post('/incele',{code:src.value,mode});if(version===id)draw(out)}
+  catch(e){if(version===id)statusBox.textContent=e.message}
+  finally{el('run').disabled=false}
+}
+example()
+</script>
+</html>

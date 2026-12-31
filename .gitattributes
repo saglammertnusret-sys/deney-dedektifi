@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Kaynak ve veri doğrulamalarının kullandığı özgün baytları koru.
+*.json -text
+*.jsonl -text
+*.csv -text
